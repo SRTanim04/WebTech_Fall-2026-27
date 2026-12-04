@@ -28,3 +28,4 @@ include "../../Controller/LoginController.php";
         </form>
     </body>
 </html>
+ei login page tar kaj surute lage nai.
